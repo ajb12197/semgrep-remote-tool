@@ -1,4 +1,4 @@
-class Semgrep-remote-tool < Formula
+class SemgrepRemoteTool < Formula
     desc "Automated Semgrep update and rules checking"
     homepage "https://github.com/ajb12197/homebrew-semgrep-remote-tool"
     url "https://github.com/ajbutt/homebrew-semgrep-remote-tool/releases/download/v12.19.7/semgrep-remote-tool-12.19.7.tar.gz"
