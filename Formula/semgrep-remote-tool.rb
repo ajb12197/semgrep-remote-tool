@@ -1,8 +1,8 @@
-class SemgrepRemoteTool < Formula
+class Semgrep-remote-tool < Formula
     desc "Automated Semgrep update and rules checking"
-    homepage "https://github.com/ajbutt/"
-    url "https://github.com/ajbutt/semgrep-remote-tool/releases/download/v12.19.7/semgrep-remote-tool-12.19.7.tar.gz"
-    sha256 "ea4ffa053385a6ebc746d039f246f779a68e2d847efb0703168fb7c295c2a599"
+    homepage "https://github.com/ajb12197/homebrew-semgrep-remote-tool"
+    url https://github.com/ajbutt/homebrew-semgrep-remote-tool/releases/download/v12.19.7/semgrep-remote-tool-12.19.7.tar.gz"
+    sha256 "4bc8c5783f683fd1bdcab9af3102fd2bdc0bb45b676bdbe6ccca325e81a1c5df"
     version "12.19.7"
 
     def install
